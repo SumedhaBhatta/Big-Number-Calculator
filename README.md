@@ -51,7 +51,7 @@ Uses the rule gcd(a, b) = gcd(b, a mod b) and repeats until b becomes 0.
 
 ## How to Run
 
-    g++ -std=c++17 -O2 bigint_simplest.cpp -o calc
+    g++ -std=c++17 -O2 bigint.cpp -o calc
     ./calc
 
 ## Example
